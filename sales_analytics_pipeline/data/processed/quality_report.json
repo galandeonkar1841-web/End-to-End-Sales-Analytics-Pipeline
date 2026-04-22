@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-04-22T02:30:37.984096",
+  "checks": [
+    {
+      "name": "Orders \u2013 NULL required fields",
+      "issues_found": 135,
+      "sample": [
+        {
+          "row": 113,
+          "field": "order_date",
+          "issue": "NULL / empty value"
+        },
+        {
+          "row": 183,
+          "field": "order_date",
+          "issue": "NULL / empty value"
+        },
+        {
+          "row": 197,
+          "field": "order_date",
+          "issue": "NULL / empty value"
+        },
+        {
+          "row": 253,
+          "field": "order_date",
+          "issue": "NULL / empty value"
+        },
+        {
+          "row": 281,
+          "field": "order_date",
+          "issue": "NULL / empty value"
+        }
+      ]
+    },
+    {
+      "name": "Orders \u2013 Negative unit price",
+      "issues_found": 151,
+      "sample": [
+        {
+          "row": 22,
+          "order_id": "ORD-00022",
+          "issue": "Negative unit_price: -159.72"
+        },
+        {
+          "row": 32,
+          "order_id": "ORD-00032",
+          "issue": "Negative unit_price: -124.57"
+        },
+        {
+          "row": 60,
+          "order_id": "ORD-00060",
+          "issue": "Negative unit_price: -1199.13"
+        },
+        {
+          "row": 85,
+          "order_id": "ORD-00085",
+          "issue": "Negative unit_price: -118.0"
+        },
+        {
+          "row": 123,
+          "order_id": "ORD-00123",
+          "issue": "Negative unit_price: -133.93"
+        }
+      ]
+    },
+    {
+      "name": "Orders \u2013 Duplicate order_id",
+      "issues_found": 0,
+      "sample": []
+    },
+    {
+      "name": "Customers \u2013 Duplicate customer_id",
+      "issues_found": 0,
+      "sample": []
+    },
+    {
+      "name": "Orders \u2013 Referential integrity",
+      "issues_found": 0,
+      "sample": []
+    },
+    {
+      "name": "Orders \u2013 Bad order_date format",
+      "issues_found": 0,
+      "sample": []
+    }
+  ]
+}

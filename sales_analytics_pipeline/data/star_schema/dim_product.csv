@@ -1,0 +1,16 @@
+product_key,product_id,product_name,category,list_price,supplier
+1,1,Laptop Pro 15,Electronics,1200.0,Supplier_2
+2,2,Wireless Headphones,Electronics,150.0,Supplier_8
+3,3,Running Shoes,Sports,89.99,Supplier_2
+4,4,Python Cookbook,Books,45.0,Supplier_3
+5,5,Smart Watch,Electronics,299.99,Supplier_2
+6,6,Yoga Mat,Sports,35.0,Supplier_1
+7,7,Coffee Maker,Home & Garden,120.0,Supplier_1
+8,8,Winter Jacket,Clothing,180.0,Supplier_4
+9,9,Protein Powder,Food & Beverage,55.0,Supplier_3
+10,10,Desk Lamp,Home & Garden,45.0,Supplier_4
+11,11,Gaming Mouse,Electronics,79.99,Supplier_7
+12,12,Novel: The Alchemist,Books,15.0,Supplier_6
+13,13,Blender,Home & Garden,89.0,Supplier_2
+14,14,Hiking Boots,Sports,140.0,Supplier_10
+15,15,Polo T-Shirt,Clothing,40.0,Supplier_10

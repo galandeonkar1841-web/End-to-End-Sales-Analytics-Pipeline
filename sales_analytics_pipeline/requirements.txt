@@ -1,0 +1,18 @@
+# ── Core (local pipeline – no extra installs on Python 3.8+) ─────────────────
+# The local pipeline (Steps 1–5) uses ONLY Python standard library:
+#   csv, json, os, datetime, collections  — already built in
+
+# ── For PySpark notebook (optional, Step 6) ───────────────────────────────────
+pyspark>=3.4.0
+
+# ── For Azure cloud deployment ────────────────────────────────────────────────
+azure-storage-blob>=12.0.0       # ADLS Gen2 / Blob storage access
+azure-identity>=1.12.0           # Azure AD authentication
+
+# ── For Power BI automation (optional) ───────────────────────────────────────
+# powerbiclient>=3.0.0           # Python Power BI REST API wrapper
+
+# ── For enhanced local analytics (optional) ──────────────────────────────────
+# pandas>=2.0.0                  # DataFrame-based analysis
+# matplotlib>=3.7.0              # Static chart exports
+# seaborn>=0.12.0                # Statistical visualisations

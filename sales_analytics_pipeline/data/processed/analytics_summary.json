@@ -1,0 +1,297 @@
+{
+  "kpis": {
+    "total_net_revenue": 1297358.84,
+    "total_orders": 2789,
+    "avg_order_value": 465.17,
+    "avg_days_to_ship": 4.0,
+    "return_rate_pct": 20.3,
+    "cancellation_rate_pct": 20.6
+  },
+  "revenue_by_month": [
+    {
+      "month": "2022-01",
+      "revenue": 47574.85
+    },
+    {
+      "month": "2022-02",
+      "revenue": 46245.53
+    },
+    {
+      "month": "2022-03",
+      "revenue": 31849.28
+    },
+    {
+      "month": "2022-04",
+      "revenue": 34912.3
+    },
+    {
+      "month": "2022-05",
+      "revenue": 31399.51
+    },
+    {
+      "month": "2022-06",
+      "revenue": 44217.07
+    },
+    {
+      "month": "2022-07",
+      "revenue": 35937.02
+    },
+    {
+      "month": "2022-08",
+      "revenue": 37668.67
+    },
+    {
+      "month": "2022-09",
+      "revenue": 36339.08
+    },
+    {
+      "month": "2022-10",
+      "revenue": 35494.7
+    },
+    {
+      "month": "2022-11",
+      "revenue": 34395.31
+    },
+    {
+      "month": "2022-12",
+      "revenue": 39739.89
+    },
+    {
+      "month": "2023-01",
+      "revenue": 31274.17
+    },
+    {
+      "month": "2023-02",
+      "revenue": 23493.46
+    },
+    {
+      "month": "2023-03",
+      "revenue": 32307.42
+    },
+    {
+      "month": "2023-04",
+      "revenue": 49438.33
+    },
+    {
+      "month": "2023-05",
+      "revenue": 38519.56
+    },
+    {
+      "month": "2023-06",
+      "revenue": 30506.56
+    },
+    {
+      "month": "2023-07",
+      "revenue": 44038.84
+    },
+    {
+      "month": "2023-08",
+      "revenue": 26873.21
+    },
+    {
+      "month": "2023-09",
+      "revenue": 25665.1
+    },
+    {
+      "month": "2023-10",
+      "revenue": 29052.35
+    },
+    {
+      "month": "2023-11",
+      "revenue": 34064.45
+    },
+    {
+      "month": "2023-12",
+      "revenue": 32964.28
+    },
+    {
+      "month": "2024-01",
+      "revenue": 28895.89
+    },
+    {
+      "month": "2024-02",
+      "revenue": 50746.44
+    },
+    {
+      "month": "2024-03",
+      "revenue": 43771.5
+    },
+    {
+      "month": "2024-04",
+      "revenue": 27784.67
+    },
+    {
+      "month": "2024-05",
+      "revenue": 57708.44
+    },
+    {
+      "month": "2024-06",
+      "revenue": 47972.09
+    },
+    {
+      "month": "2024-07",
+      "revenue": 15479.41
+    },
+    {
+      "month": "2024-08",
+      "revenue": 36075.48
+    },
+    {
+      "month": "2024-09",
+      "revenue": 39161.19
+    },
+    {
+      "month": "2024-10",
+      "revenue": 28970.3
+    },
+    {
+      "month": "2024-11",
+      "revenue": 27735.7
+    },
+    {
+      "month": "2024-12",
+      "revenue": 39086.79
+    }
+  ],
+  "revenue_by_region": [
+    {
+      "region": "East",
+      "revenue": 299169.16
+    },
+    {
+      "region": "West",
+      "revenue": 295190.89
+    },
+    {
+      "region": "South",
+      "revenue": 279853.32
+    },
+    {
+      "region": "Central",
+      "revenue": 249551.9
+    },
+    {
+      "region": "North",
+      "revenue": 173593.57
+    }
+  ],
+  "revenue_by_category": [
+    {
+      "category": "Electronics",
+      "revenue": 865525.76
+    },
+    {
+      "category": "Sports",
+      "revenue": 132083.94
+    },
+    {
+      "category": "Home & Garden",
+      "revenue": 128847.57
+    },
+    {
+      "category": "Clothing",
+      "revenue": 114565.97
+    },
+    {
+      "category": "Books",
+      "revenue": 30590.3
+    },
+    {
+      "category": "Food & Beverage",
+      "revenue": 25745.3
+    }
+  ],
+  "top_products": [
+    {
+      "product": "Laptop Pro 15",
+      "category": "Electronics",
+      "revenue": 586507.82,
+      "units_sold": 525
+    },
+    {
+      "product": "Smart Watch",
+      "category": "Electronics",
+      "revenue": 150268.31,
+      "units_sold": 536
+    },
+    {
+      "product": "Winter Jacket",
+      "category": "Clothing",
+      "revenue": 92576.24,
+      "units_sold": 554
+    },
+    {
+      "product": "Wireless Headphones",
+      "category": "Electronics",
+      "revenue": 88197.28,
+      "units_sold": 627
+    },
+    {
+      "product": "Hiking Boots",
+      "category": "Sports",
+      "revenue": 69730.91,
+      "units_sold": 542
+    },
+    {
+      "product": "Coffee Maker",
+      "category": "Home & Garden",
+      "revenue": 65853.77,
+      "units_sold": 594
+    },
+    {
+      "product": "Running Shoes",
+      "category": "Sports",
+      "revenue": 43279.17,
+      "units_sold": 517
+    },
+    {
+      "product": "Gaming Mouse",
+      "category": "Electronics",
+      "revenue": 40552.35,
+      "units_sold": 546
+    },
+    {
+      "product": "Blender",
+      "category": "Home & Garden",
+      "revenue": 38661.42,
+      "units_sold": 466
+    },
+    {
+      "product": "Protein Powder",
+      "category": "Food & Beverage",
+      "revenue": 25745.3,
+      "units_sold": 501
+    }
+  ],
+  "churn_summary": {
+    "total_customers": 500,
+    "active_2024": 429,
+    "churn_risk_count": 71,
+    "churn_rate_pct": 14.2,
+    "by_region": {
+      "North": 13,
+      "South": 9,
+      "Central": 15,
+      "East": 16,
+      "West": 18
+    }
+  },
+  "channel_mix": [
+    {
+      "channel": "Partner",
+      "revenue": 347195.41
+    },
+    {
+      "channel": "Mobile App",
+      "revenue": 329399.81
+    },
+    {
+      "channel": "In-Store",
+      "revenue": 316165.7
+    },
+    {
+      "channel": "Online",
+      "revenue": 304597.92
+    }
+  ]
+}
